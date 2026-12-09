@@ -124,13 +124,13 @@ Follow these steps to reproduce the analysis:
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/yourusername/data-analytics-project.git
+git clone https://github.com/zarchihw/customer_behavior_analysis.git
 ```
 
 **2. Navigate to the project folder**
 
 ```bash
-cd data-analytics-project
+cd customer_behavior_analysis
 ```
 
 **3. Install the required Python libraries**
