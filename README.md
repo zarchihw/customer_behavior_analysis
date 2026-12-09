@@ -197,10 +197,10 @@ It reflects an end-to-end approach to solving business problems using data.
 
 ---
 
-**Author:** [Your Name]
+**Author:** [Zar Chi Han Win]
 
 **Role:** Aspiring Data Analyst
 
-**GitHub:** [Your GitHub Profile URL]
+**GitHub:** [https://github.com/zarchihw]
 
-**LinkedIn:** [Your LinkedIn Profile URL]
+**LinkedIn:** [https://www.linkedin.com/in/zarchihanwin/]
